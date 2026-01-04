@@ -1,0 +1,38 @@
+{
+    "meshes": [
+        {
+            "name": "highGround",
+            "id": "d4e5f6a7-b8c9-4d0e-1f2a-3b4c5d6e7f8a",
+            "uniqueId": 1767555786145,
+            "type": "Mesh",
+            "position": [
+                150,
+                10,
+                150
+            ],
+            "rotation": [
+                0,
+                0,
+                0
+            ],
+            "scaling": [
+                2,
+                0.2,
+                2
+            ],
+            "isEnabled": true,
+            "isVisible": true,
+            "pickable": true,
+            "receiveShadows": true,
+            "visibility": 1,
+            "geometryId": "0ba89c0a-1fc1-414a-af14-ffbc7ee3200d",
+            "materialId": "f0a1b2c3-d4e5-4f6a-8b9c-0d1e2f3a4b5c",
+            "metadata": {
+                "type": "Box",
+                "width": 200,
+                "depth": 200,
+                "height": 20
+            }
+        }
+    ]
+}

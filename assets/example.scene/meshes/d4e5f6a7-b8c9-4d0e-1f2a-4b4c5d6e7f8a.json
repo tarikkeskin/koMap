@@ -1,0 +1,38 @@
+{
+    "meshes": [
+        {
+            "name": "tree3_leaves",
+            "id": "d4e5f6a7-b8c9-4d0e-1f2a-4b4c5d6e7f8a",
+            "uniqueId": 1767555786151,
+            "type": "Mesh",
+            "position": [
+                80,
+                45,
+                -120
+            ],
+            "rotation": [
+                0,
+                0,
+                0
+            ],
+            "scaling": [
+                0.3,
+                0.3,
+                0.3
+            ],
+            "isEnabled": true,
+            "isVisible": true,
+            "pickable": true,
+            "receiveShadows": true,
+            "visibility": 1,
+            "geometryId": "0ba89c0a-1fc1-414a-af14-ffbc7ee3200d",
+            "materialId": "b2c3d4e5-f6a7-4b8c-9d0e-1f2a3b4c5d6e",
+            "metadata": {
+                "type": "Box",
+                "width": 30,
+                "depth": 30,
+                "height": 30
+            }
+        }
+    ]
+}

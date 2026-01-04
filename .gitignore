@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# IDE files
+.vscode/
+.idea/
+.DS_Store
+
+# Editor cache
+.export-cache.json
+.bjseditor/
+
+# Temporary sync script
+sync_scene.py

@@ -1,0 +1,38 @@
+{
+    "meshes": [
+        {
+            "name": "tree1_trunk",
+            "id": "e5f6a7b8-c9d0-4e1f-2a3b-4c5d6e7f8a9b",
+            "uniqueId": 1767555786146,
+            "type": "Mesh",
+            "position": [
+                -100,
+                20,
+                -100
+            ],
+            "rotation": [
+                0,
+                0,
+                0
+            ],
+            "scaling": [
+                0.05,
+                0.4,
+                0.05
+            ],
+            "isEnabled": true,
+            "isVisible": true,
+            "pickable": true,
+            "receiveShadows": true,
+            "visibility": 1,
+            "geometryId": "0ba89c0a-1fc1-414a-af14-ffbc7ee3200d",
+            "materialId": "a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d",
+            "metadata": {
+                "type": "Box",
+                "width": 5,
+                "depth": 5,
+                "height": 40
+            }
+        }
+    ]
+}
